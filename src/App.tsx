@@ -1440,7 +1440,7 @@ preparedness. Always contact Nepal Tourist Police (1144) or HRA directly during 
             </nav>
           </div>
 
-          {/* Right Zone: Language Selector (Globe + L01-L12 ▾) & "Plan your trip →" CTA */}
+          {/* Right Zone: Language Selector (Globe) & "Plan your trip →" CTA */}
           <div className="flex items-center gap-3 shrink-0">
             <div className="flex items-center gap-1 text-xs font-semibold text-[#15324B] bg-slate-100 hover:bg-slate-200/70 rounded-full px-2.5 py-1.5 border border-slate-200">
               <Globe className="w-3.5 h-3.5 text-[#15324B]" />
