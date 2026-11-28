@@ -1447,7 +1447,7 @@ preparedness. Always contact Nepal Tourist Police (1144) or HRA directly during 
               <select
                 value={language}
                 onChange={(e) => handleLanguageChange(e.target.value as LanguageCode)}
-                aria-label="Language selector L01 to L12"
+                aria-label="Language selector"
                 className="bg-transparent text-[#15324B] font-semibold text-xs focus:outline-none cursor-pointer"
               >
                 {OFFICIAL_LANGUAGES.map((lang) => (
