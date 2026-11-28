@@ -1452,7 +1452,7 @@ preparedness. Always contact Nepal Tourist Police (1144) or HRA directly during 
               >
                 {OFFICIAL_LANGUAGES.map((lang) => (
                   <option key={lang.code} value={lang.code}>
-                    {lang.code === '
+                    {lang.code === 01'
                       ? ' English'
                       : `${lang.code}: ${lang.nativeName} (${lang.nameEn})`}
                   </option>
